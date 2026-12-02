@@ -23,3 +23,4 @@ asst1/prog6_kmeans/*.log
 .venv/
 asst1/prog6_kmeans/data.dat
 asst1/prog6_kmeans/*.log
+*:Zone.Identifier
